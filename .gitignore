@@ -1,0 +1,32 @@
+# Compiled simulation executables
+*_test
+*_compile
+alu_test
+alu_a_mux_test
+assembler_test
+cpu_compile
+imem_compile
+
+# Build directories
+obj_dir/
+regression_build/
+
+# Simulation output
+*.vcd
+*.fst
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+forwarding_edge_cases
+hazard_edge_cases
