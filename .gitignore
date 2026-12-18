@@ -30,3 +30,9 @@ Thumbs.db
 
 forwarding_edge_cases
 hazard_edge_cases
+
+# C++ reference model executable
+reference_model_test.exe
+
+# Verilator generated build files
+verilator_build/
