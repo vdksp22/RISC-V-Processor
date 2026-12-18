@@ -21,11 +21,13 @@ The processor uses four pipeline registers to transfer instruction data and cont
 - EX/MEM
 - MEM/WB
 
-### Architecture Diagrams
+## Architecture Diagram
 
-![Processor Architecture](docs/architecture.png)
+![RISC-V Processor Architecture](docs/architecture.png)
 
-![Five-Stage Datapath](docs/datapath.png)
+## Five-Stage Datapath
+
+![RISC-V Datapath](docs/datapath.png)
 
 ## Key Features
 
