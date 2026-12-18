@@ -47,16 +47,16 @@ for tb in "${testbenches[@]}"; do
     echo
 done
 
-echo "========================================"
+
 echo "           FINAL SUMMARY"
-echo "========================================"
+
 echo "Total testbenches : $total"
 echo "Passed            : $passed"
 echo "Failed            : $failed"
-echo "========================================"
 
-if [ "$failed" -eq 0 ] && [ "$total" -eq 32 ]; then
-    echo "ALL 32 TESTBENCHES PASSED!"
+
+if [ "$failed" -eq 0 ] && [ "$total" -eq 33 ]; then
+    echo "ALL 33 TESTBENCHES PASSED!"
 else
     echo "REGRESSION NEEDS ATTENTION."
 fi
