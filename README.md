@@ -23,11 +23,15 @@ The processor uses four pipeline registers to transfer instruction data and cont
 
 ## Architecture Diagram
 
-![RISC-V Processor Architecture](docs/architecture.png)
+![RISC-V Processor Architecture](./docs/architecture.png)
 
 ## Five-Stage Datapath
 
-![RISC-V Datapath](docs/datapath.png)
+![RISC-V Datapath](./docs/datapath.png)
+
+## Key Features
+
+## Key Features
 
 ## Key Features
 
